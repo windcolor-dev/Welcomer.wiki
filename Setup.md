@@ -1,0 +1,1 @@
+For setup you will need Spigot or a fork of it. Drop the latest release into your plugins folder and restart the server. Configure the messages and/or commands in the config generated in the Welcomer folder. You can also disable msgs/cmds by setting "enabled" to false. Restart the server and you are good to go!
